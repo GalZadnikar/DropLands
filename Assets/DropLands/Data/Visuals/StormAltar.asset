@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: StormAltar
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: The storm shrine's crystal altar (storms come in a later pass).
+  prefab: {fileID: 696692102740689841, guid: 709774009bc14f94cb7c8ed239e1b54e, type: 3}
+  variants: []
+  deadPrefab: {fileID: 24889909937290410, guid: 987908e67c5fdca49a28799b03672d3d, type: 3}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.6
+  hitShake: 0.2
+  hitShakeSpeed: 50
+  shakeTilts: 0
+  breakFx: {fileID: 0}
+  hitFx: {fileID: 0}

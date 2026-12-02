@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Sword
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'variant: Weapon evolution 0-3. Pivot at the hand; the blade
+    points along +Y.'
+  prefab: {fileID: 4401410442518400769, guid: ed38fe9e1a7e2ff48bc2581e91dcaae1, type: 3}
+  variants:
+  - label: Weapon evolution 0
+    variant: 0
+    tier: -1
+    look: -1
+    prefab: {fileID: 4401410442518400769, guid: ed38fe9e1a7e2ff48bc2581e91dcaae1, type: 3}
+  - label: Weapon evolution 1
+    variant: 1
+    tier: -1
+    look: -1
+    prefab: {fileID: 6630168938961914155, guid: c4e497514c7d7c24c916b83565341887, type: 3}
+  - label: Weapon evolution 2
+    variant: 2
+    tier: -1
+    look: -1
+    prefab: {fileID: 8320739787171555298, guid: 60556b2d79d015242b5921ce60acd569, type: 3}
+  - label: Weapon evolution 3
+    variant: 3
+    tier: -1
+    look: -1
+    prefab: {fileID: 4583270823025290925, guid: a30564d85e5df7343aec3a98c13a4830, type: 3}
+  deadPrefab: {fileID: 0}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.6
+  hitShake: 0.5
+  hitShakeSpeed: 50
+  shakeTilts: 1
+  breakFx: {fileID: 0}
+  hitFx: {fileID: 0}

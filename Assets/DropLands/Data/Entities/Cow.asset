@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ff91877272855b48afd5612c5a5ce22, type: 3}
+  m_Name: Cow
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityDefinition
+  kind: 4
+  displayName: Cow
+  baseHp: 14
+  drops: {fileID: 11400000, guid: d5d0631d5a30a574eb83198cf50aa7ff, type: 2}
+  objectWorth: 2
+  lootBase: 1.5
+  regrowSeconds: 60
+  hitChunks: {r: 0.9, g: 0.35, b: 0.3, a: 1}
+  breakChunks: {r: 0.9, g: 0.3, b: 0.25, a: 1}
+  breakChunkCount: 6
+  breakChunkHeight: 1
+  breakChunkSpeed: 5
+  breakChunkSize: 0.25
+  breakChunkLife: 0.8
+  breakChunkUp: 5
+  handLootApplies: 0
+  labelHeight: 1.7
+  visual: {fileID: 11400000, guid: a282bdbd045855144a0f5086b5886093, type: 2}

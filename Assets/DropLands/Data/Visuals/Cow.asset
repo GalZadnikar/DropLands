@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Cow
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'tier: valley zone 2-5 (darker brown farther out).
+
+    Rig
+    pivots: Head, Leg_FL, Leg_FR, Leg_BL, Leg_BR.'
+  prefab: {fileID: 145200850703461093, guid: 74160a63cc0a58b41a9da1b0ac3df888, type: 3}
+  variants:
+  - label: cow, zone 2
+    variant: -1
+    tier: 2
+    look: -1
+    prefab: {fileID: 145200850703461093, guid: 74160a63cc0a58b41a9da1b0ac3df888, type: 3}
+  - label: cow, zone 3
+    variant: -1
+    tier: 3
+    look: -1
+    prefab: {fileID: 5455527283392900349, guid: 87b3461c23ad931419e1909d55f6e0c9, type: 3}
+  - label: cow, zone 4
+    variant: -1
+    tier: 4
+    look: -1
+    prefab: {fileID: 6913750410940511537, guid: 4ea9f9474afbe5144aee236692cf7fb1, type: 3}
+  - label: cow, zone 5
+    variant: -1
+    tier: 5
+    look: -1
+    prefab: {fileID: 7091934178775617604, guid: b103887d7487af748bd3fbb3d163ea2a, type: 3}
+  deadPrefab: {fileID: 0}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.8
+  hitShake: 0.5
+  hitShakeSpeed: 50
+  shakeTilts: 1
+  breakFx: {fileID: 0}
+  hitFx: {fileID: 0}

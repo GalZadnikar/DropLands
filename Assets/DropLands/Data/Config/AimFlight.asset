@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1dd9892ce2b7e444e919088861734302, type: 3}
+  m_Name: AimFlight
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.AimConfig
+  referenceScreenHeight: 844
+  maxAngleDeg: 18
+  pullPx: 140
+  sidePx: 130
+  knobPx: 56
+  cancelM: 14
+  deadMin: 36
+  bandM: 20
+  bandX: 1.3
+  steep: 3
+  slack: 20
+  nearMetresPerPx: 0.22857143
+  fineFrom: 60
+  fineTo: 150
+  fineGain: 0.3
+  fineSlow: {x: 180, y: 700}
+  maxAir: 2.8
+  baseSpeed: 65
+  speedPerEvolve: 0.35
+  minShot: 10
+  arcBase: 6
+  arcPerM: 0.28
+  arcCapM: 200
+  spin: {x: 8, y: 12}

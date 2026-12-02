@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f2c85c544b43474880eb84bffb576ba, type: 3}
+  m_Name: FxSet_V2
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.FxSet
+  launch:
+    prefab: {fileID: 153256, guid: fe394d041df1a0547990f49cf653249f, type: 3}
+    scale: 1.5
+    offset: {x: 0, y: 1.2, z: 0}
+    life: 3
+  flightTrail:
+    prefab: {fileID: 130620, guid: 1bff3d95f687092458215d6af5ecc998, type: 3}
+    scale: 1.2
+    offset: {x: 0, y: 0, z: 0}
+    life: 8
+  landing:
+    prefab: {fileID: 195466, guid: 56c3274d2f9ec214ab584a80b5ce2d6d, type: 3}
+    scale: 4
+    offset: {x: 0, y: 0.15, z: 0}
+    life: 4
+  landingHeavy:
+    prefab: {fileID: 1890581295539120, guid: 0e1c7fb597c927a41893518fb7dc7472, type: 3}
+    scale: 2.6
+    offset: {x: 0, y: 0.5, z: 0}
+    life: 4
+  waterSplash:
+    prefab: {fileID: 1574644137851012, guid: 6fb46d7795a52ff42a59f55547b337c0, type: 3}
+    scale: 2.2
+    offset: {x: 0, y: 0, z: 0}
+    life: 4
+  heavyHit:
+    prefab: {fileID: 152628, guid: 4e42a2081531c814fa4774bd0d6b45df, type: 3}
+    scale: 1.4
+    offset: {x: 0, y: 0, z: 0}
+    life: 3
+  heroHurt:
+    prefab: {fileID: 107336, guid: 3547e5e490f502041ae6e8a59042e4bd, type: 3}
+    scale: 1.4
+    offset: {x: 0, y: 0, z: 0}
+    life: 2
+  heroDeath:
+    prefab: {fileID: 188560, guid: 9c3b7f4ace8832b40abe6afe89fbcd91, type: 3}
+    scale: 2.2
+    offset: {x: 0, y: 1, z: 0}
+    life: 4
+  foxBite:
+    prefab: {fileID: 171468, guid: 9bb3c2595cddc25468a1fccc3b563ae4, type: 3}
+    scale: 1.6
+    offset: {x: 0, y: 0, z: 0}
+    life: 2
+  pickupCollect:
+    prefab: {fileID: 1211592783823396, guid: 0332f6b7ceb64594f9bf84901361a4f1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0, z: 0}
+    life: 2
+  deliver:
+    prefab: {fileID: 164832, guid: cc4edba986607ba48b17927b27d25e4e, type: 3}
+    scale: 2
+    offset: {x: 0, y: 1.5, z: 0}
+    life: 4
+  upgrade:
+    prefab: {fileID: 5986565895683014295, guid: 01da1ea694d5825418e940e2029741ed, type: 3}
+    scale: 1.2
+    offset: {x: 0, y: 0.2, z: 0}
+    life: 4
+  upgradeMajor:
+    prefab: {fileID: 9158635742410941698, guid: 0767fdb081295684aa29dc66fa58825d, type: 3}
+    scale: 1.6
+    offset: {x: 0, y: 0.2, z: 0}
+    life: 5
+  playPrefabSounds: 0
+  builtinChunks: 0.5

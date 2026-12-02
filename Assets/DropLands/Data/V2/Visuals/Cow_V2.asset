@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Cow_V2
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'Quirky Series cattle.
+
+    tier: valley zone 2 = cow, 3 = buffalo,
+    4 = ox, 5 = dark ox.
+
+    Animator: Speed (0 still, 1 walk, 2 run), Graze, Hit.'
+  prefab: {fileID: 7371774107726167055, guid: 2e5dd8e36a873d847855eceb01514731, type: 3}
+  variants:
+  - label: 'zone 2: cow'
+    variant: -1
+    tier: 2
+    look: -1
+    prefab: {fileID: 7371774107726167055, guid: 2e5dd8e36a873d847855eceb01514731, type: 3}
+  - label: 'zone 3: buffalo'
+    variant: -1
+    tier: 3
+    look: -1
+    prefab: {fileID: 5660081487127597962, guid: 73c1b0727eaac9a45843aa584a38d0d0, type: 3}
+  - label: 'zone 4: ox'
+    variant: -1
+    tier: 4
+    look: -1
+    prefab: {fileID: 6295804538936118949, guid: 04582d1ab61d5bf498dc94bf9e689001, type: 3}
+  - label: 'zone 5: dark ox'
+    variant: -1
+    tier: 5
+    look: -1
+    prefab: {fileID: 8276242075382794473, guid: 7abbc05f6ce3512479bb7ccf1930f51b, type: 3}
+  deadPrefab: {fileID: 0}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.8
+  hitShake: 0.5
+  hitShakeSpeed: 50
+  shakeTilts: 1
+  breakFx: {fileID: 147324, guid: c51e34914bd18ff4880b11005334182e, type: 3}
+  hitFx: {fileID: 1271427470271044, guid: ae571ae70ab87624084b26e70ea885ef, type: 3}
+  fxScale: 1.7
+  hitFxHeight: 1
+  seatedOffset: {x: 0, y: 0, z: 0}

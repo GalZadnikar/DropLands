@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: CampFire
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'The fire: children Flame_Outer, Flame_Inner, Glow flicker (CampFire
+    component).'
+  prefab: {fileID: 5460047548380218119, guid: 44fb7430015a2614db8f05b45db19854, type: 3}
+  variants: []
+  deadPrefab: {fileID: 0}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.6
+  hitShake: 0.5
+  hitShakeSpeed: 50
+  shakeTilts: 1
+  breakFx: {fileID: 0}
+  hitFx: {fileID: 0}

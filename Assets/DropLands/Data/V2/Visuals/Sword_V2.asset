@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Sword_V2
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'KayKit swords.
+
+    variant: Weapon evolution 0-3 (short sword,
+    sword, greatsword, royal greatsword).'
+  prefab: {fileID: 7009357271826653910, guid: 1a3e4abae86c28f45acd22fdc2995e4d, type: 3}
+  variants:
+  - label: evolution 0
+    variant: 0
+    tier: -1
+    look: -1
+    prefab: {fileID: 7009357271826653910, guid: 1a3e4abae86c28f45acd22fdc2995e4d, type: 3}
+  - label: evolution 1
+    variant: 1
+    tier: -1
+    look: -1
+    prefab: {fileID: 5377161985196527298, guid: f8534f642329cee4c82bf4c3a1bb0373, type: 3}
+  - label: evolution 2
+    variant: 2
+    tier: -1
+    look: -1
+    prefab: {fileID: 7610035879528552400, guid: dbc1db3cc5994194c9e3d92949643ffe, type: 3}
+  - label: evolution 3
+    variant: 3
+    tier: -1
+    look: -1
+    prefab: {fileID: 5853974897400875555, guid: 144726441a0764341a7fa6ea8672cf97, type: 3}
+  deadPrefab: {fileID: 0}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.6
+  hitShake: 0.5
+  hitShakeSpeed: 50
+  shakeTilts: 1
+  breakFx: {fileID: 0}
+  hitFx: {fileID: 0}
+  fxScale: 1
+  hitFxHeight: 1
+  seatedOffset: {x: 0, y: 0, z: 0}

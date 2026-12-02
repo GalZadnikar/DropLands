@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Sheep_V2
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'Quirky Series sheep. Animator: Speed (0 still, 1 walk, 2 run),
+    Graze, Hit.'
+  prefab: {fileID: 6272353550348449398, guid: 6dd703a2d9535794f849327509c83b2f, type: 3}
+  variants: []
+  deadPrefab: {fileID: 0}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.8
+  hitShake: 0.5
+  hitShakeSpeed: 50
+  shakeTilts: 1
+  breakFx: {fileID: 147324, guid: c51e34914bd18ff4880b11005334182e, type: 3}
+  hitFx: {fileID: 1271427470271044, guid: ae571ae70ab87624084b26e70ea885ef, type: 3}
+  fxScale: 1.5
+  hitFxHeight: 0.9
+  seatedOffset: {x: 0, y: 0, z: 0}

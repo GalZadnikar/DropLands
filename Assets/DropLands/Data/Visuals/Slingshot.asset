@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Slingshot
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'variant: Slingshot evolution 0-4
+
+    look: 1 once the Slingshot
+    has been upgraded (leather bindings)
+
+    The bands and the pouch are drawn by
+    the game (colours in the Visual Theme).'
+  prefab: {fileID: 8447213494559171802, guid: 7f4ed3acc7945704083eea249e18759e, type: 3}
+  variants:
+  - label: Slingshot evolution 0
+    variant: 0
+    tier: -1
+    look: 0
+    prefab: {fileID: 8447213494559171802, guid: 7f4ed3acc7945704083eea249e18759e, type: 3}
+  - label: Slingshot evolution 0, upgraded once
+    variant: 0
+    tier: -1
+    look: 1
+    prefab: {fileID: 5886625036130821284, guid: e405811b40dc5c947a1104c8972bb30b, type: 3}
+  - label: Slingshot evolution 1
+    variant: 1
+    tier: -1
+    look: 0
+    prefab: {fileID: 6077568520154035622, guid: d5121a82c8afe2543a0d0815354c4e59, type: 3}
+  - label: Slingshot evolution 1, upgraded once
+    variant: 1
+    tier: -1
+    look: 1
+    prefab: {fileID: 6330114634923322823, guid: f11e7ec75c35467498600aa7935c70da, type: 3}
+  - label: Slingshot evolution 2
+    variant: 2
+    tier: -1
+    look: 0
+    prefab: {fileID: 6739093738194903605, guid: 067cc4957d1ac1745ba3a2f14e8148fc, type: 3}
+  - label: Slingshot evolution 2, upgraded once
+    variant: 2
+    tier: -1
+    look: 1
+    prefab: {fileID: 9076797722244516828, guid: 16d4cc6b9ba0c1a419316819efde9d94, type: 3}
+  - label: Slingshot evolution 3
+    variant: 3
+    tier: -1
+    look: 0
+    prefab: {fileID: 1552413216405330913, guid: 86a7571301180c04099fa626e7872828, type: 3}
+  - label: Slingshot evolution 3, upgraded once
+    variant: 3
+    tier: -1
+    look: 1
+    prefab: {fileID: 1462645387606094950, guid: 6bc1d0c385470564b968f520827f06cc, type: 3}
+  - label: Slingshot evolution 4
+    variant: 4
+    tier: -1
+    look: 0
+    prefab: {fileID: 3042521703291648217, guid: 3134f3f4a9fbdc54bbe3a3dd49412599, type: 3}
+  - label: Slingshot evolution 4, upgraded once
+    variant: 4
+    tier: -1
+    look: 1
+    prefab: {fileID: 5395657550483375066, guid: 69724575adbc58545a1bf029cad6a318, type: 3}
+  deadPrefab: {fileID: 0}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.6
+  hitShake: 0.5
+  hitShakeSpeed: 50
+  shakeTilts: 1
+  breakFx: {fileID: 0}
+  hitFx: {fileID: 0}

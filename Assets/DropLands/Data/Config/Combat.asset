@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9eeba81b03c29c4aa9f27b07993194d, type: 3}
+  m_Name: Combat
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.CombatConfig
+  playerSpeed: 9
+  heroScale: 1.3
+  heroRadius: 0.45
+  hip: 0.72
+  stepUp: 0.8
+  gravity: 36
+  hopOff: 4.5
+  sameLevel: 2.2
+  shockMult: 4
+  reachStatic: 1.2
+  reachAnimal: 1.3
+  reachFox: 2
+  reachMonster: 1.5
+  peacefulReach: 7
+  heavyEvery: 3
+  swordHeavyMult: 2.5
+  swordGraceTime: 0.6
+  swordGraceDist: 2
+  heavyHitstop: 0.07
+  heavyShake: 0.28
+  foxDamage: 10
+  foxAggro: 11
+  foxGround: 5
+  foxLeash: 26
+  foxSpeed: 6.5
+  foxWindup: 0.42
+  foxCooldown: 1.3
+  foxBiteRange: 1.15
+  packCallAt: 0.5
+  packCallRadius: 10
+  packHowlTime: 0.6
+  packWander: 3
+  soloWander: 8
+  waterDrain: 0.08
+  waterSinkIn: 1.6
+  waterDepth: 2.7
+  waterSpeed: 0.55
+  waterNoBlast: 0.06
+  dropKeep: 0.5
+  dropSimilar: 1.25
+  dropReach: 1.2

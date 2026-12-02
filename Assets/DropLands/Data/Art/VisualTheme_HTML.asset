@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6aaa69693161fcd4f9b3c007cba5f21f, type: 3}
+  m_Name: VisualTheme_HTML
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.VisualTheme
+  sunDirection: {x: 0.45, y: 0.8, z: 0.35}
+  sunColor: {r: 1, g: 0.95, b: 0.85, a: 1}
+  sunIntensity: 0.78
+  ambientGround: {r: 0.42, g: 0.4, b: 0.36, a: 1}
+  ambientSky: {r: 0.62, g: 0.7, b: 0.82, a: 1}
+  fogColor: {r: 0.68, g: 0.84, b: 0.95, a: 1}
+  fogOffset: {x: 70, y: 520}
+  aimFogFromRange: {x: 0.6, y: 1.3, z: 100}
+  zoneColors:
+  - {r: 0.47, g: 0.72, b: 0.34, a: 1}
+  - {r: 0.36, g: 0.62, b: 0.3, a: 1}
+  - {r: 0.45, g: 0.52, b: 0.28, a: 1}
+  - {r: 0.5, g: 0.44, b: 0.32, a: 1}
+  - {r: 0.36, g: 0.32, b: 0.34, a: 1}
+  zoneSpan: 95
+  cliffBands:
+  - {r: 0.55, g: 0.48, b: 0.42, a: 1}
+  - {r: 0.62, g: 0.55, b: 0.47, a: 1}
+  - {r: 0.5, g: 0.44, b: 0.4, a: 1}
+  rampTop: {r: 0.72, g: 0.6, b: 0.42, a: 1}
+  rampSide: {r: 0.52, g: 0.45, b: 0.38, a: 1}
+  rampSteps: {r: 0.62, g: 0.5, b: 0.35, a: 1}
+  water: {r: 0.32, g: 0.62, b: 0.86, a: 1}
+  waterGlow: 0.25
+  sand: {r: 0.85, g: 0.8, b: 0.6, a: 1}
+  sandGlow: 0.1
+  bandColor: {r: 0.35, g: 0.2, b: 0.12, a: 1}
+  bandColorEvolved: {r: 0.9, g: 0.3, b: 0.2, a: 1}
+  bandColorTop: {r: 0.8, g: 0.4, b: 1, a: 1}
+  pouchColor: {r: 0.42, g: 0.26, b: 0.14, a: 1}
+  pouchLip: {r: 0.36, g: 0.22, b: 0.12, a: 1}
+  blastRing: {r: 1, g: 0.95, b: 0.8, a: 1}
+  blastRingOuter: {r: 1, g: 0.7, b: 0.3, a: 1}
+  blastDirt: {r: 0.55, g: 0.42, b: 0.28, a: 1}
+  blastSparks: {r: 1, g: 0.85, b: 0.5, a: 1}
+  crater: {r: 0.3, g: 0.22, b: 0.14, a: 1}
+  aimPin: {r: 1, g: 0.5, b: 0.2, a: 1}
+  biteMarker: {r: 1, g: 0.25, b: 0.05, a: 1}
+  deathBeacon: {r: 1, g: 0.3, b: 0.22, a: 1}
+  heavySpark: {r: 1, g: 0.85, b: 0.45, a: 1}
+  toonAmount: 0
+  rampThreshold: 0.1
+  rampSmoothing: 0.12
+  shadeSaturation: 0
+  shadowTint: {r: 0.78, g: 0.82, b: 1, a: 1}
+  shadowTintAmount: 0
+  realtimeShadows: 0
+  shadowStrength: 0.75
+  blobShadowStrength: 1
+  rimColor: {r: 1, g: 0.95, b: 0.85, a: 1}
+  rimStrength: 0
+  rimMin: 0.55
+  rimMax: 0.95
+  outlineWidth: 0
+  outlineDarkness: 0.65
+  opaque: {fileID: 2100000, guid: c3257a9b397087d4392fb278c684e586, type: 2}
+  transparent: {fileID: 2100000, guid: 2ef002ce7703bbf4ba4cabc630950941, type: 2}
+  outlined: {fileID: 2100000, guid: e721eed734c9a52469195857063ac742, type: 2}

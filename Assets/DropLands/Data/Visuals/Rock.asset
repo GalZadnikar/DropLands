@@ -1,0 +1,183 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Rock
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'variant: shape 0-2
+
+    tier: valley zone 1-5 (zone 3+ has
+    a crystal)
+
+    look: 2 = weathered, with moss'
+  prefab: {fileID: 9068215124267831421, guid: 3cacc65c229b39a4f88241e1a4f21d89, type: 3}
+  variants:
+  - label: rock shape 0, zone 1, look 1
+    variant: 0
+    tier: 1
+    look: 1
+    prefab: {fileID: 9068215124267831421, guid: 3cacc65c229b39a4f88241e1a4f21d89, type: 3}
+  - label: rock shape 0, zone 1, look 2
+    variant: 0
+    tier: 1
+    look: 2
+    prefab: {fileID: 3883283981153611401, guid: 69073c6ced72dc94d9707862ebbc0d7c, type: 3}
+  - label: rock shape 0, zone 2, look 1
+    variant: 0
+    tier: 2
+    look: 1
+    prefab: {fileID: 6355447885829816462, guid: 9add90bddff715e45b8949944b6fed12, type: 3}
+  - label: rock shape 0, zone 2, look 2
+    variant: 0
+    tier: 2
+    look: 2
+    prefab: {fileID: 7873948630482517780, guid: 43d9abf3a18120a43a4d27a97b3bcd56, type: 3}
+  - label: rock shape 0, zone 3, look 1
+    variant: 0
+    tier: 3
+    look: 1
+    prefab: {fileID: 7956073014949390456, guid: 986568d29a860c7458f7f5a62229fb9d, type: 3}
+  - label: rock shape 0, zone 3, look 2
+    variant: 0
+    tier: 3
+    look: 2
+    prefab: {fileID: 3243060651754825578, guid: 74a6ce6206b5d8a4788b4f1121cc77fb, type: 3}
+  - label: rock shape 0, zone 4, look 1
+    variant: 0
+    tier: 4
+    look: 1
+    prefab: {fileID: 1122466022360174941, guid: 4413fcd2b895c244bba508ad3ad9c2a1, type: 3}
+  - label: rock shape 0, zone 4, look 2
+    variant: 0
+    tier: 4
+    look: 2
+    prefab: {fileID: 6778825210729064270, guid: 620c9222d4d024b42a2e01c65fc98f59, type: 3}
+  - label: rock shape 0, zone 5, look 1
+    variant: 0
+    tier: 5
+    look: 1
+    prefab: {fileID: 8254367095694259603, guid: 4b9d548e300b1d24d8c7f3e0c0be193c, type: 3}
+  - label: rock shape 0, zone 5, look 2
+    variant: 0
+    tier: 5
+    look: 2
+    prefab: {fileID: 8449742591474710302, guid: 0cbd57e51dc6f1f4abff0193ca4e15c2, type: 3}
+  - label: rock shape 1, zone 1, look 1
+    variant: 1
+    tier: 1
+    look: 1
+    prefab: {fileID: 4218359934574722402, guid: c4871dcd8e0736c45905df06369a6a95, type: 3}
+  - label: rock shape 1, zone 1, look 2
+    variant: 1
+    tier: 1
+    look: 2
+    prefab: {fileID: 1005130991925065919, guid: 658152dbc066d7d4b96022d070e0744f, type: 3}
+  - label: rock shape 1, zone 2, look 1
+    variant: 1
+    tier: 2
+    look: 1
+    prefab: {fileID: 4260443829228037559, guid: 1d8bcfb2734e00040b1bb614ccf7838b, type: 3}
+  - label: rock shape 1, zone 2, look 2
+    variant: 1
+    tier: 2
+    look: 2
+    prefab: {fileID: 2296668479627931551, guid: f99f5bdf3ca593a48bd9a64810f859b3, type: 3}
+  - label: rock shape 1, zone 3, look 1
+    variant: 1
+    tier: 3
+    look: 1
+    prefab: {fileID: 2338369530824878847, guid: c6ba966b62def1045b24300eafe0d099, type: 3}
+  - label: rock shape 1, zone 3, look 2
+    variant: 1
+    tier: 3
+    look: 2
+    prefab: {fileID: 7675705085776102737, guid: 7a039a4efbe73974d8be380bad044dc9, type: 3}
+  - label: rock shape 1, zone 4, look 1
+    variant: 1
+    tier: 4
+    look: 1
+    prefab: {fileID: 1733107085877142906, guid: 016cc1c61d259b54cb22fe5800b0b174, type: 3}
+  - label: rock shape 1, zone 4, look 2
+    variant: 1
+    tier: 4
+    look: 2
+    prefab: {fileID: 5684397583945259609, guid: 182a3ab2d060fe74ab3c2db86504f869, type: 3}
+  - label: rock shape 1, zone 5, look 1
+    variant: 1
+    tier: 5
+    look: 1
+    prefab: {fileID: 4155700016078852555, guid: b116874fa83339f449a0caa7d0ab55cd, type: 3}
+  - label: rock shape 1, zone 5, look 2
+    variant: 1
+    tier: 5
+    look: 2
+    prefab: {fileID: 1645310069379356224, guid: 9307a47203aeaeb4bb37ef1a65d38a62, type: 3}
+  - label: rock shape 2, zone 1, look 1
+    variant: 2
+    tier: 1
+    look: 1
+    prefab: {fileID: 4257083746346190352, guid: 943c2d52c0480ce43b394ddb9ca141a3, type: 3}
+  - label: rock shape 2, zone 1, look 2
+    variant: 2
+    tier: 1
+    look: 2
+    prefab: {fileID: 8657386721924297362, guid: eb229d5e473d22643969acd0095630c3, type: 3}
+  - label: rock shape 2, zone 2, look 1
+    variant: 2
+    tier: 2
+    look: 1
+    prefab: {fileID: 1173095318516356895, guid: e9f34abfaeb18f24e8c409e77c612530, type: 3}
+  - label: rock shape 2, zone 2, look 2
+    variant: 2
+    tier: 2
+    look: 2
+    prefab: {fileID: 4173620213971533753, guid: 10a345bdf1e774040837d47a115de6d2, type: 3}
+  - label: rock shape 2, zone 3, look 1
+    variant: 2
+    tier: 3
+    look: 1
+    prefab: {fileID: 41994150975342102, guid: 9211b7968129c574aa604ca9a00af317, type: 3}
+  - label: rock shape 2, zone 3, look 2
+    variant: 2
+    tier: 3
+    look: 2
+    prefab: {fileID: 3428437787723347020, guid: c399007ec836eed45bea7a65a4ed1252, type: 3}
+  - label: rock shape 2, zone 4, look 1
+    variant: 2
+    tier: 4
+    look: 1
+    prefab: {fileID: 4567830388767652458, guid: cc0781763b6d94a4fb46868d51299f57, type: 3}
+  - label: rock shape 2, zone 4, look 2
+    variant: 2
+    tier: 4
+    look: 2
+    prefab: {fileID: 2221932437467787990, guid: 22eb3e31a88ff7b4fa1071d5fde72c11, type: 3}
+  - label: rock shape 2, zone 5, look 1
+    variant: 2
+    tier: 5
+    look: 1
+    prefab: {fileID: 8022517282776476653, guid: 4f5f1d6d1734cb343b85d0bb33b629d1, type: 3}
+  - label: rock shape 2, zone 5, look 2
+    variant: 2
+    tier: 5
+    look: 2
+    prefab: {fileID: 2121512658310691412, guid: 94741ef26346dc94781d792f89fa2d49, type: 3}
+  deadPrefab: {fileID: 1757366554553033740, guid: 781d74a5beb52a248bbe9bd1efa04a6c, type: 3}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.6
+  hitShake: 0.3
+  hitShakeSpeed: 60
+  shakeTilts: 0
+  breakFx: {fileID: 0}
+  hitFx: {fileID: 0}

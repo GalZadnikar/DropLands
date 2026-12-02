@@ -1,0 +1,253 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Tree
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'variant: 0 = cone tree, 1 = round tree
+
+    tier: valley zone
+    1-5 (every 95 m)
+
+    look: 1-4, older and bigger farther out (more wood)'
+  prefab: {fileID: 1189910916037943554, guid: 6e97d7d0c2eb053498e7f79fe36c4771, type: 3}
+  variants:
+  - label: cone tree, zone 1, look 1
+    variant: 0
+    tier: 1
+    look: 1
+    prefab: {fileID: 1189910916037943554, guid: 6e97d7d0c2eb053498e7f79fe36c4771, type: 3}
+  - label: cone tree, zone 1, look 2
+    variant: 0
+    tier: 1
+    look: 2
+    prefab: {fileID: 6376183008842882190, guid: a8cabed97bda0be4d9549d91e40bc02a, type: 3}
+  - label: cone tree, zone 1, look 3
+    variant: 0
+    tier: 1
+    look: 3
+    prefab: {fileID: 1150107251991522234, guid: bdcc295a567c4ac4180fd62a98150bd9, type: 3}
+  - label: cone tree, zone 1, look 4
+    variant: 0
+    tier: 1
+    look: 4
+    prefab: {fileID: 3708027985855186460, guid: 812bc04ce366b634393c8c6fae7d9b80, type: 3}
+  - label: cone tree, zone 2, look 1
+    variant: 0
+    tier: 2
+    look: 1
+    prefab: {fileID: 1814575602916240419, guid: ef1704ee201c69e438759711b4b50722, type: 3}
+  - label: cone tree, zone 2, look 2
+    variant: 0
+    tier: 2
+    look: 2
+    prefab: {fileID: 8312147417805538334, guid: c64e4e1b6dc2d0546a403e4e8d8c0d71, type: 3}
+  - label: cone tree, zone 2, look 3
+    variant: 0
+    tier: 2
+    look: 3
+    prefab: {fileID: 2297949297128597551, guid: 08854331e3ea7cd47a088e4df89a38e1, type: 3}
+  - label: cone tree, zone 2, look 4
+    variant: 0
+    tier: 2
+    look: 4
+    prefab: {fileID: 1168369222460812897, guid: 406c5fdd3845c1049a80c26c817d1ec0, type: 3}
+  - label: cone tree, zone 3, look 1
+    variant: 0
+    tier: 3
+    look: 1
+    prefab: {fileID: 1319099324115397409, guid: b8f72964bd93b494290095b050bb123c, type: 3}
+  - label: cone tree, zone 3, look 2
+    variant: 0
+    tier: 3
+    look: 2
+    prefab: {fileID: 4263827771634838422, guid: 18fdc8272b8e3c4498d0c3675660d948, type: 3}
+  - label: cone tree, zone 3, look 3
+    variant: 0
+    tier: 3
+    look: 3
+    prefab: {fileID: 504157210356841289, guid: cc502ddc3b6c2d34cb7a9c6a2407ece1, type: 3}
+  - label: cone tree, zone 3, look 4
+    variant: 0
+    tier: 3
+    look: 4
+    prefab: {fileID: 8491998814385894993, guid: c55ad38f37762a741a98fd90b35efbc5, type: 3}
+  - label: cone tree, zone 4, look 1
+    variant: 0
+    tier: 4
+    look: 1
+    prefab: {fileID: 5580620241413034150, guid: 02448da1e73e7e24cb273b04c40a8373, type: 3}
+  - label: cone tree, zone 4, look 2
+    variant: 0
+    tier: 4
+    look: 2
+    prefab: {fileID: 2361061087830365358, guid: f3716c8aac780474096198575a9cc162, type: 3}
+  - label: cone tree, zone 4, look 3
+    variant: 0
+    tier: 4
+    look: 3
+    prefab: {fileID: 4880987219076653472, guid: 194f6c9b1fdd8e943850b8f89f975961, type: 3}
+  - label: cone tree, zone 4, look 4
+    variant: 0
+    tier: 4
+    look: 4
+    prefab: {fileID: 3322693190555522768, guid: 366a670818f985949a69bf52ab02b513, type: 3}
+  - label: cone tree, zone 5, look 1
+    variant: 0
+    tier: 5
+    look: 1
+    prefab: {fileID: 7548726880472671220, guid: cec059274ec1b5f40b8114add8496dca, type: 3}
+  - label: cone tree, zone 5, look 2
+    variant: 0
+    tier: 5
+    look: 2
+    prefab: {fileID: 8810194564507197942, guid: 585c6b588612514458dc0f64bc1c804c, type: 3}
+  - label: cone tree, zone 5, look 3
+    variant: 0
+    tier: 5
+    look: 3
+    prefab: {fileID: 5535642264801499983, guid: 14510b59cd13643459043cf34f43aa41, type: 3}
+  - label: cone tree, zone 5, look 4
+    variant: 0
+    tier: 5
+    look: 4
+    prefab: {fileID: 2736173734278997365, guid: a70fcd16cfa3c404684e3159956c19a0, type: 3}
+  - label: round tree, zone 1, look 1
+    variant: 1
+    tier: 1
+    look: 1
+    prefab: {fileID: 3311782593554530037, guid: 0b2edf8d10e358346a9b95a84577b969, type: 3}
+  - label: round tree, zone 1, look 2
+    variant: 1
+    tier: 1
+    look: 2
+    prefab: {fileID: 8664330448962419663, guid: ae85e3135f9d553479312ab530cc75e8, type: 3}
+  - label: round tree, zone 1, look 3
+    variant: 1
+    tier: 1
+    look: 3
+    prefab: {fileID: 7220496666125178837, guid: 3cbbb174993a8e041b683b1160f97ee2, type: 3}
+  - label: round tree, zone 1, look 4
+    variant: 1
+    tier: 1
+    look: 4
+    prefab: {fileID: 5812585574391906880, guid: 87243c97aafb07842b1bcb6412807c18, type: 3}
+  - label: round tree, zone 2, look 1
+    variant: 1
+    tier: 2
+    look: 1
+    prefab: {fileID: 2521412386257578185, guid: ebc020d03e37e8b4a989fe891f228213, type: 3}
+  - label: round tree, zone 2, look 2
+    variant: 1
+    tier: 2
+    look: 2
+    prefab: {fileID: 3910199775472862691, guid: ecda885d8fd88c140966026082cc1b47, type: 3}
+  - label: round tree, zone 2, look 3
+    variant: 1
+    tier: 2
+    look: 3
+    prefab: {fileID: 9119913412664370382, guid: cf6602cf712387a458a70080c13bb8f5, type: 3}
+  - label: round tree, zone 2, look 4
+    variant: 1
+    tier: 2
+    look: 4
+    prefab: {fileID: 437076968164167914, guid: e02f9912ca427a74e90ac0e6ae87103c, type: 3}
+  - label: round tree, zone 3, look 1
+    variant: 1
+    tier: 3
+    look: 1
+    prefab: {fileID: 8818777294907190680, guid: 3febd06187c109a4d9753f43954e91b7, type: 3}
+  - label: round tree, zone 3, look 2
+    variant: 1
+    tier: 3
+    look: 2
+    prefab: {fileID: 676881150553066020, guid: 6d417840d2978a746803cbb939d78724, type: 3}
+  - label: round tree, zone 3, look 3
+    variant: 1
+    tier: 3
+    look: 3
+    prefab: {fileID: 8693089781966914086, guid: 3f9c2a29a5c4fe043bbd23622c84a717, type: 3}
+  - label: round tree, zone 3, look 4
+    variant: 1
+    tier: 3
+    look: 4
+    prefab: {fileID: 822191065279761811, guid: d852b67a60fb10e4bbf4eff1b38ba8f8, type: 3}
+  - label: round tree, zone 4, look 1
+    variant: 1
+    tier: 4
+    look: 1
+    prefab: {fileID: 2827490018052329184, guid: 409104d5c2d313748b41ad823ff983f5, type: 3}
+  - label: round tree, zone 4, look 2
+    variant: 1
+    tier: 4
+    look: 2
+    prefab: {fileID: 8318345609272641605, guid: 9200fd5b4f58d944e9ed0fbe443b9366, type: 3}
+  - label: round tree, zone 4, look 3
+    variant: 1
+    tier: 4
+    look: 3
+    prefab: {fileID: 5561709200087813189, guid: fa22eef9ec4ce744592af8051926bbaf, type: 3}
+  - label: round tree, zone 4, look 4
+    variant: 1
+    tier: 4
+    look: 4
+    prefab: {fileID: 6112082696119303848, guid: ac1d3c84cefcbec418da4bcc7a3b2638, type: 3}
+  - label: round tree, zone 5, look 1
+    variant: 1
+    tier: 5
+    look: 1
+    prefab: {fileID: 3368584520586558256, guid: 73bdeaf045c03cb44b161208d17d599a, type: 3}
+  - label: round tree, zone 5, look 2
+    variant: 1
+    tier: 5
+    look: 2
+    prefab: {fileID: 8254634238614408795, guid: 265b853537186c348991622393962c76, type: 3}
+  - label: round tree, zone 5, look 3
+    variant: 1
+    tier: 5
+    look: 3
+    prefab: {fileID: 6664400240824619083, guid: c0c1123b4fc499c43a3e6b2ab62c6a7f, type: 3}
+  - label: round tree, zone 5, look 4
+    variant: 1
+    tier: 5
+    look: 4
+    prefab: {fileID: 7508764259097839339, guid: 429b45dca55342a4b953f6d22e424b43, type: 3}
+  deadPrefab: {fileID: 7943412253456139558, guid: 7ef69a63ebb064940b08f0a1609b19a5, type: 3}
+  deadVariants:
+  - label: stump, look 1
+    variant: -1
+    tier: -1
+    look: 1
+    prefab: {fileID: 7943412253456139558, guid: 7ef69a63ebb064940b08f0a1609b19a5, type: 3}
+  - label: stump, look 2
+    variant: -1
+    tier: -1
+    look: 2
+    prefab: {fileID: 6463097956360059361, guid: cd18e51394a76da46a9af0cffdf4e01c, type: 3}
+  - label: stump, look 3
+    variant: -1
+    tier: -1
+    look: 3
+    prefab: {fileID: 8564198660311994273, guid: 5b20e20fba87b37449afc54b9d17f8c0, type: 3}
+  - label: stump, look 4
+    variant: -1
+    tier: -1
+    look: 4
+    prefab: {fileID: 2109804234308854754, guid: 46c285fd9a8c0fc48b5544889b0630ac, type: 3}
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.6
+  hitShake: 0.5
+  hitShakeSpeed: 50
+  shakeTilts: 1
+  breakFx: {fileID: 0}
+  hitFx: {fileID: 0}

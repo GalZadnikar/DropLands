@@ -1,0 +1,19 @@
+{
+    "name": "DropLands.Runtime",
+    "rootNamespace": "DropLands",
+    "references": [
+        "Unity.InputSystem",
+        "Unity.Cinemachine",
+        "QuickOutline",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

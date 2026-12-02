@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ff91877272855b48afd5612c5a5ce22, type: 3}
+  m_Name: Ruin
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityDefinition
+  kind: 2
+  displayName: Ruin
+  baseHp: 42
+  drops: {fileID: 11400000, guid: e96c01a5331b3804abceefb1398c5545, type: 2}
+  objectWorth: 3
+  lootBase: 1
+  regrowSeconds: 240
+  hitChunks: {r: 0.65, g: 0.65, b: 0.68, a: 1}
+  breakChunks: {r: 0.8, g: 0.72, b: 0.58, a: 1}
+  breakChunkCount: 8
+  breakChunkHeight: 2
+  breakChunkSpeed: 6
+  breakChunkSize: 0.4
+  breakChunkLife: 1
+  breakChunkUp: 6
+  handLootApplies: 1
+  labelHeight: 1.8
+  visual: {fileID: 11400000, guid: cb3506eece6aa4343af9f73a852d44b5, type: 2}

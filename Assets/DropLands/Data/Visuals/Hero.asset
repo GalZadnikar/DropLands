@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Hero
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'variant: Body evolution 0-4 (armour; it all turns gold at 4)
+
+    look:
+    1 once Body has been upgraded (leather jerkin before the 2nd evolution)
+
+    Rig
+    pivots: Leg_L, Leg_R, Arm_L, Arm_R, Hand_R (the weapon goes here). Animator (optional):
+    Speed, Attack, Hit, Sit.'
+  prefab: {fileID: 6033946867455646642, guid: 4397c19c899e946449f578a2f8a591ae, type: 3}
+  variants:
+  - label: Body evolution 0
+    variant: 0
+    tier: -1
+    look: 0
+    prefab: {fileID: 6033946867455646642, guid: 4397c19c899e946449f578a2f8a591ae, type: 3}
+  - label: Body evolution 1
+    variant: 1
+    tier: -1
+    look: 0
+    prefab: {fileID: 5319759666826086706, guid: c540f0b69c8c78a4c9f9878546f60113, type: 3}
+  - label: Body evolution 2
+    variant: 2
+    tier: -1
+    look: 0
+    prefab: {fileID: 5141281142396511611, guid: ae5a1ac0f7989fa47a6a6c19e63c6542, type: 3}
+  - label: Body evolution 3
+    variant: 3
+    tier: -1
+    look: 0
+    prefab: {fileID: 385652298291469829, guid: 96b678f983f33494a9f0f6872019b2ff, type: 3}
+  - label: Body evolution 4
+    variant: 4
+    tier: -1
+    look: 0
+    prefab: {fileID: 734016084802185017, guid: 32ddb5cb1dcc0f04c81d6e070a81e852, type: 3}
+  - label: Body evolution 0 + leather
+    variant: 0
+    tier: -1
+    look: 1
+    prefab: {fileID: 7477570594220373227, guid: 4bed5c1834908384c80e5ecf161106c0, type: 3}
+  - label: Body evolution 1 + leather
+    variant: 1
+    tier: -1
+    look: 1
+    prefab: {fileID: 4803701492895991767, guid: 448d4e7c04660554fb45ed350c452059, type: 3}
+  - label: Body evolution 2
+    variant: 2
+    tier: -1
+    look: 1
+    prefab: {fileID: 5141281142396511611, guid: ae5a1ac0f7989fa47a6a6c19e63c6542, type: 3}
+  - label: Body evolution 3
+    variant: 3
+    tier: -1
+    look: 1
+    prefab: {fileID: 385652298291469829, guid: 96b678f983f33494a9f0f6872019b2ff, type: 3}
+  - label: Body evolution 4
+    variant: 4
+    tier: -1
+    look: 1
+    prefab: {fileID: 734016084802185017, guid: 32ddb5cb1dcc0f04c81d6e070a81e852, type: 3}
+  deadPrefab: {fileID: 0}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.6
+  hitShake: 0.5
+  hitShakeSpeed: 50
+  shakeTilts: 1
+  breakFx: {fileID: 0}
+  hitFx: {fileID: 0}

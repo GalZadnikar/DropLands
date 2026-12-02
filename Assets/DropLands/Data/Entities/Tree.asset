@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ff91877272855b48afd5612c5a5ce22, type: 3}
+  m_Name: Tree
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityDefinition
+  kind: 0
+  displayName: Tree
+  baseHp: 20
+  drops: {fileID: 11400000, guid: 3ff7fa79c63fb87408ab714054f54a4b, type: 2}
+  objectWorth: 2
+  lootBase: 1
+  regrowSeconds: 90
+  hitChunks: {r: 0.6, g: 0.42, b: 0.25, a: 1}
+  breakChunks: {r: 0.3, g: 0.6, b: 0.25, a: 1}
+  breakChunkCount: 5
+  breakChunkHeight: 2
+  breakChunkSpeed: 5
+  breakChunkSize: 0.35
+  breakChunkLife: 1
+  breakChunkUp: 5
+  handLootApplies: 1
+  labelHeight: 2.6
+  visual: {fileID: 11400000, guid: e80753f6b72deb04892bc608d0dafa28, type: 2}

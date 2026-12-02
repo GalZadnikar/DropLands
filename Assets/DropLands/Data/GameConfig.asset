@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14b833037901a9540bc7d56f3bbaf6ef, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.GameConfig
+  progression: {fileID: 11400000, guid: e8b48b42303e6824a84675dc4e880392, type: 2}
+  combat: {fileID: 11400000, guid: 52285d4e245a523479dbc7604b784cca, type: 2}
+  aim: {fileID: 11400000, guid: a3e8c805862c8384c9485ea9ad38caaa, type: 2}
+  cameraShots: {fileID: 11400000, guid: 4e8338131af5aa5479746009774d70cd, type: 2}
+  world: {fileID: 11400000, guid: e895c1d2732a21442ad16cfe8e9d24d2, type: 2}
+  layout: {fileID: 11400000, guid: 8e522fe42c842f0498baa0bc4e2da7a5, type: 2}
+  wood: {fileID: 11400000, guid: 3ff7fa79c63fb87408ab714054f54a4b, type: 2}
+  stone: {fileID: 11400000, guid: e96c01a5331b3804abceefb1398c5545, type: 2}
+  meat: {fileID: 11400000, guid: d5d0631d5a30a574eb83198cf50aa7ff, type: 2}
+  slingUpgrade: {fileID: 11400000, guid: b0dbcabc54bfdef49989d910b19da2ec, type: 2}
+  bodyUpgrade: {fileID: 11400000, guid: 06cdc05df23df8b48a76e8d7ec0cc2c2, type: 2}
+  weaponUpgrade: {fileID: 11400000, guid: 7b601d3512c5bf84a82d8b9d5a929dd3, type: 2}
+  hands: {fileID: 11400000, guid: ac8ddac1b749f4d4984618adddf35270, type: 2}
+  sword: {fileID: 11400000, guid: f78d59069bbddb3498656614c38c9099, type: 2}
+  tree: {fileID: 11400000, guid: 8509dea4c2de738429459ab9dac7a750, type: 2}
+  rock: {fileID: 11400000, guid: fd7452f661193f64aa270e595fdb690e, type: 2}
+  ruin: {fileID: 11400000, guid: 93f7007309d86c54ba076ed912d2438d, type: 2}
+  altar: {fileID: 11400000, guid: 17482733e57306946a548a05ca67bede, type: 2}
+  sheep: {fileID: 11400000, guid: 6ac3b3d1f381ed44187733b821eda8c8, type: 2}
+  cow: {fileID: 11400000, guid: 6ae1d0506cb805f4a92879bb0d26d416, type: 2}
+  fox: {fileID: 11400000, guid: f00cab0c492a4e34291cfe68a1a04a31, type: 2}
+  theme: {fileID: 11400000, guid: f553108dc2d55bc47ba8ddc12f99e738, type: 2}
+  ui: {fileID: 11400000, guid: 9dfbbbb14ce573345971dfdfbb2030b1, type: 2}
+  audio: {fileID: 11400000, guid: 498a04b837425924e8236e3b449664de, type: 2}
+  primitives: {fileID: 11400000, guid: e3773596073d544418fcb1be80434d71, type: 2}
+  hero: {fileID: 11400000, guid: 3945e40c89a7d254e9de6a7424d1255b, type: 2}
+  slingshot: {fileID: 11400000, guid: 718f29dfb0077a542912ac41621234e0, type: 2}
+  camp: {fileID: 11400000, guid: 98d3ed1956154e54cae244e8162bc397, type: 2}
+  campFire: {fileID: 11400000, guid: d5749f2378333c242b3eb69e29a8b5d6, type: 2}
+  mountain: {fileID: 11400000, guid: bd6fafc5d0af45044afe49827803199d, type: 2}
+  tower: {fileID: 11400000, guid: bc50a3adcdbe125448e98edab4494a02, type: 2}
+  approach: {fileID: 11400000, guid: 7d1eeb3a9457519478b6e6a8c0fc319b, type: 2}
+  ground: {fileID: 11400000, guid: 52d6224bd7018ca46866c549ca79c00b, type: 2}
+  plateaus: {fileID: 11400000, guid: 64938145d404128488ea4771f0c5ee87, type: 2}

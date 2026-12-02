@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c857fb63d1538d64c81dca2025dfe418, type: 3}
+  m_Name: Primitives
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.PrimitiveLibrary
+  meshes:
+  - {fileID: 4300000, guid: 96591f000bd410e44a002567b16761ba, type: 2}
+  - {fileID: 4300000, guid: 498b634eb0e73f54e9a68f35343c6926, type: 2}
+  - {fileID: 4300000, guid: 73ee6c1039b99634eb7d9ba9c417df8b, type: 2}
+  - {fileID: 4300000, guid: 502c9536f2e91e6459b5977b7ac685eb, type: 2}
+  - {fileID: 4300000, guid: 49f5602188b227248a6855c5e9e0a379, type: 2}
+  - {fileID: 4300000, guid: ce5d0f2b0e252af46b07a8246ffd9e38, type: 2}
+  - {fileID: 4300000, guid: 3e15f917af92e084f9f19237ae71c729, type: 2}
+  - {fileID: 4300000, guid: 021def4918639e54f8c92ed1b5858ff5, type: 2}
+  - {fileID: 4300000, guid: c78038a3cf0f1c748a6ccfed9395874c, type: 2}
+  - {fileID: 4300000, guid: 449aade9c30c41843a23bb8472c52cd0, type: 2}
+  - {fileID: 4300000, guid: d7f05b683e6058e47a4a591c4995e1e1, type: 2}
+  - {fileID: 4300000, guid: 531c0adc07f147c4189aa6c8b1c68739, type: 2}
+  fxOpaque: {fileID: 2100000, guid: d52a6ebaf4a6e63448fb5048b33ea316, type: 2}
+  fxTransparent: {fileID: 2100000, guid: 757b63a1718c3ad45b5c6800fa91677e, type: 2}

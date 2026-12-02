@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Rock_V2
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'EmaceArt Tiny Forest rocks.
+
+    variant: 0 = boulder (a crystal
+    cluster from zone 3 on), 1 = pair of rocks, 2 = blocks
+
+    tier: valley zone
+    1-5 (tinted cooler farther out)
+
+    look: 2 = mossy (green tint)
+
+    Rubble
+    is still the base set''s.'
+  prefab: {fileID: 5724088132622674834, guid: 05b118a8d5cedc6498eadb62d987acbe, type: 3}
+  variants:
+  - label: Boulder, zone 1, look 1
+    variant: 0
+    tier: 1
+    look: 1
+    prefab: {fileID: 5724088132622674834, guid: 05b118a8d5cedc6498eadb62d987acbe, type: 3}
+  - label: Boulder, zone 1, look 2
+    variant: 0
+    tier: 1
+    look: 2
+    prefab: {fileID: 251903327073130633, guid: 1ca5d002e8ee67a4ebca3c5370d1380b, type: 3}
+  - label: Boulder, zone 2, look 1
+    variant: 0
+    tier: 2
+    look: 1
+    prefab: {fileID: 6095337511147785591, guid: e12b036d56f9fc342ad37a3eb5b93d5a, type: 3}
+  - label: Boulder, zone 2, look 2
+    variant: 0
+    tier: 2
+    look: 2
+    prefab: {fileID: 5976737036909081553, guid: 42dc4da199f81fb4b81e7aa4fc323087, type: 3}
+  - label: Crystal, zone 3, look 1
+    variant: 0
+    tier: 3
+    look: 1
+    prefab: {fileID: 5724508253910754264, guid: bb9a70e4ae63318499195af3d62deb2b, type: 3}
+  - label: Crystal, zone 3, look 2
+    variant: 0
+    tier: 3
+    look: 2
+    prefab: {fileID: 6152427618480913631, guid: 4d6add68009569047b29f8f39a0c0ba8, type: 3}
+  - label: Crystal, zone 4, look 1
+    variant: 0
+    tier: 4
+    look: 1
+    prefab: {fileID: 5857399649048200267, guid: 5106df0cda76f38488b3c4ccad459d79, type: 3}
+  - label: Crystal, zone 4, look 2
+    variant: 0
+    tier: 4
+    look: 2
+    prefab: {fileID: 1386307286845373822, guid: 66e1eb39d8f8ddf4d82b1b19b94edb11, type: 3}
+  - label: Crystal, zone 5, look 1
+    variant: 0
+    tier: 5
+    look: 1
+    prefab: {fileID: 1896940628466546165, guid: fca863ae490e1bb4f8d9c41143d9c73b, type: 3}
+  - label: Crystal, zone 5, look 2
+    variant: 0
+    tier: 5
+    look: 2
+    prefab: {fileID: 1705109512989766543, guid: b9b720f2b58bd264b973f2c132ede89b, type: 3}
+  - label: Pair, zone 1, look 1
+    variant: 1
+    tier: 1
+    look: 1
+    prefab: {fileID: 5159143123811665045, guid: 508f06a11b31d2d4c96c7dc9343673ef, type: 3}
+  - label: Pair, zone 1, look 2
+    variant: 1
+    tier: 1
+    look: 2
+    prefab: {fileID: 7248728144995670352, guid: 6ae9d48a23adcdf4d97a039232ed74b2, type: 3}
+  - label: Pair, zone 2, look 1
+    variant: 1
+    tier: 2
+    look: 1
+    prefab: {fileID: 1165310284545548915, guid: 53dbbdab1d17ead4e9533c9ea79fec56, type: 3}
+  - label: Pair, zone 2, look 2
+    variant: 1
+    tier: 2
+    look: 2
+    prefab: {fileID: 9117928237464490546, guid: 60f22c8e1ca40f343b0be74265a60a01, type: 3}
+  - label: Pair, zone 3, look 1
+    variant: 1
+    tier: 3
+    look: 1
+    prefab: {fileID: 7487445811525487126, guid: bcb19824c2026c94b8331de31102beb1, type: 3}
+  - label: Pair, zone 3, look 2
+    variant: 1
+    tier: 3
+    look: 2
+    prefab: {fileID: 229304300252962805, guid: be848737a7ac66c4e9044f309e0fed95, type: 3}
+  - label: Pair, zone 4, look 1
+    variant: 1
+    tier: 4
+    look: 1
+    prefab: {fileID: 5508767010513586091, guid: bc8caa873afc84d47bf56d12e25f194d, type: 3}
+  - label: Pair, zone 4, look 2
+    variant: 1
+    tier: 4
+    look: 2
+    prefab: {fileID: 5634543324855128570, guid: 355466b0cf0680a47999f124836aa919, type: 3}
+  - label: Pair, zone 5, look 1
+    variant: 1
+    tier: 5
+    look: 1
+    prefab: {fileID: 5907269812904289781, guid: 4476a65794afcbf48979103822fc6f70, type: 3}
+  - label: Pair, zone 5, look 2
+    variant: 1
+    tier: 5
+    look: 2
+    prefab: {fileID: 6824726551650337588, guid: f85efe5530bc47e49bd6a93de60f6134, type: 3}
+  - label: Blocks, zone 1, look 1
+    variant: 2
+    tier: 1
+    look: 1
+    prefab: {fileID: 1933524649203662390, guid: 150d9ae12bb40544ab1e397f395f646a, type: 3}
+  - label: Blocks, zone 1, look 2
+    variant: 2
+    tier: 1
+    look: 2
+    prefab: {fileID: 5275492887375396851, guid: b2c85292a035c734c968c0f490f0f28b, type: 3}
+  - label: Blocks, zone 2, look 1
+    variant: 2
+    tier: 2
+    look: 1
+    prefab: {fileID: 4470140309669539766, guid: 237c1e27f11e8ae4e8c8b436f48d8e58, type: 3}
+  - label: Blocks, zone 2, look 2
+    variant: 2
+    tier: 2
+    look: 2
+    prefab: {fileID: 6729184839985084020, guid: 4ae3c2525d1ef214099276517212152d, type: 3}
+  - label: Blocks, zone 3, look 1
+    variant: 2
+    tier: 3
+    look: 1
+    prefab: {fileID: 6163347588568404011, guid: 60fecb3d5a7089f4396468112b351e7d, type: 3}
+  - label: Blocks, zone 3, look 2
+    variant: 2
+    tier: 3
+    look: 2
+    prefab: {fileID: 3751288452819558794, guid: a4624b3f98b64174eab314ec3a957718, type: 3}
+  - label: Blocks, zone 4, look 1
+    variant: 2
+    tier: 4
+    look: 1
+    prefab: {fileID: 9152464901206755936, guid: d70b5ffc1c85b924f9ed3f40baebefda, type: 3}
+  - label: Blocks, zone 4, look 2
+    variant: 2
+    tier: 4
+    look: 2
+    prefab: {fileID: 3472938843652349505, guid: 9177e46b1f0873841a3b050b8d105271, type: 3}
+  - label: Blocks, zone 5, look 1
+    variant: 2
+    tier: 5
+    look: 1
+    prefab: {fileID: 5033284233917751926, guid: dbd1fff7e7bb797409dd05acb68d2ff1, type: 3}
+  - label: Blocks, zone 5, look 2
+    variant: 2
+    tier: 5
+    look: 2
+    prefab: {fileID: 3500165300254577428, guid: ef6469d1e56e00c42a4993cf50e03d48, type: 3}
+  deadPrefab: {fileID: 1757366554553033740, guid: 781d74a5beb52a248bbe9bd1efa04a6c, type: 3}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.6
+  hitShake: 0.3
+  hitShakeSpeed: 60
+  shakeTilts: 0
+  breakFx: {fileID: 1471140406605954, guid: 65764dc3d99d1d4439ff6535f1533f92, type: 3}
+  hitFx: {fileID: 1883296549405982, guid: 58787be5d7d8ef54f916803a49d320d5, type: 3}
+  fxScale: 1.4
+  hitFxHeight: 0.9
+  seatedOffset: {x: 0, y: 0, z: 0}

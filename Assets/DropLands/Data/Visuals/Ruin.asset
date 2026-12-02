@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e669046e9fcd5e14e8857277f5a8b907, type: 3}
+  m_Name: Ruin
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.EntityVisual
+  variantKeyMeaning: 'variant: column height step 0-7 (2.5 m to 6 m)
+
+    look: 1-3,
+    older farther out (moss, then ivy)'
+  prefab: {fileID: 4265909760131808521, guid: 7b35af9f61e4fd747a68c96c7fa0598a, type: 3}
+  variants:
+  - label: ruin 2,5 m, look 1
+    variant: 0
+    tier: -1
+    look: 1
+    prefab: {fileID: 1931993699149532836, guid: 05ed6033fe227ef4e8adb02a717d4d01, type: 3}
+  - label: ruin 2,5 m, look 2
+    variant: 0
+    tier: -1
+    look: 2
+    prefab: {fileID: 3757134782034411839, guid: 43823c528fa665643937f68b802cfef3, type: 3}
+  - label: ruin 2,5 m, look 3
+    variant: 0
+    tier: -1
+    look: 3
+    prefab: {fileID: 6335170704434722919, guid: afce3c29b8337064e9ba28769f202359, type: 3}
+  - label: ruin 3,0 m, look 1
+    variant: 1
+    tier: -1
+    look: 1
+    prefab: {fileID: 7494779012337894792, guid: 22c20556cfbc7544a9cb00d40ec626e3, type: 3}
+  - label: ruin 3,0 m, look 2
+    variant: 1
+    tier: -1
+    look: 2
+    prefab: {fileID: 4628818979884908682, guid: c113503ffacec354c93feb94104de651, type: 3}
+  - label: ruin 3,0 m, look 3
+    variant: 1
+    tier: -1
+    look: 3
+    prefab: {fileID: 152217009561351366, guid: ba6666d696f36d646b50085341a80ec8, type: 3}
+  - label: ruin 3,5 m, look 1
+    variant: 2
+    tier: -1
+    look: 1
+    prefab: {fileID: 1721928942939219860, guid: 3cc3a954ba1ae5b4b9528a40f626cb3c, type: 3}
+  - label: ruin 3,5 m, look 2
+    variant: 2
+    tier: -1
+    look: 2
+    prefab: {fileID: 4901029149693261315, guid: 0a38e96e05f46fe4d9107d86faa10f17, type: 3}
+  - label: ruin 3,5 m, look 3
+    variant: 2
+    tier: -1
+    look: 3
+    prefab: {fileID: 2784729931318916938, guid: da0862e356e28364db364c9c8a25f93b, type: 3}
+  - label: ruin 4,0 m, look 1
+    variant: 3
+    tier: -1
+    look: 1
+    prefab: {fileID: 4265909760131808521, guid: 7b35af9f61e4fd747a68c96c7fa0598a, type: 3}
+  - label: ruin 4,0 m, look 2
+    variant: 3
+    tier: -1
+    look: 2
+    prefab: {fileID: 2962327990919496857, guid: a10cdb45ca176c942a78f0ae6546f459, type: 3}
+  - label: ruin 4,0 m, look 3
+    variant: 3
+    tier: -1
+    look: 3
+    prefab: {fileID: 6663565419391751014, guid: b5f558d786caf204fb6ffda5dda99d1a, type: 3}
+  - label: ruin 4,5 m, look 1
+    variant: 4
+    tier: -1
+    look: 1
+    prefab: {fileID: 5353535056781787572, guid: 15eca41541e5cc74581e8df88c11c4b4, type: 3}
+  - label: ruin 4,5 m, look 2
+    variant: 4
+    tier: -1
+    look: 2
+    prefab: {fileID: 1909892969467336647, guid: 142eee406070ea54d959ea9cc8331108, type: 3}
+  - label: ruin 4,5 m, look 3
+    variant: 4
+    tier: -1
+    look: 3
+    prefab: {fileID: 8474278694503618440, guid: c948a28865ce329468be369af1aab140, type: 3}
+  - label: ruin 5,0 m, look 1
+    variant: 5
+    tier: -1
+    look: 1
+    prefab: {fileID: 8536646814797077953, guid: 44852d070560b7a4e87b9246cc136164, type: 3}
+  - label: ruin 5,0 m, look 2
+    variant: 5
+    tier: -1
+    look: 2
+    prefab: {fileID: 8219727259707417226, guid: a7a859cfd881f314a8555fc5b53cccd9, type: 3}
+  - label: ruin 5,0 m, look 3
+    variant: 5
+    tier: -1
+    look: 3
+    prefab: {fileID: 9208226791115685002, guid: a1947a34a9c4bd946b05e20d9aeca356, type: 3}
+  - label: ruin 5,5 m, look 1
+    variant: 6
+    tier: -1
+    look: 1
+    prefab: {fileID: 8919768826633282139, guid: f8bd735337e023243ae5538b72a7d74e, type: 3}
+  - label: ruin 5,5 m, look 2
+    variant: 6
+    tier: -1
+    look: 2
+    prefab: {fileID: 4174769907794490945, guid: 59e89199a6d70aa4a998aea96481881f, type: 3}
+  - label: ruin 5,5 m, look 3
+    variant: 6
+    tier: -1
+    look: 3
+    prefab: {fileID: 8764277598101721438, guid: 9c555abc74023164e8b8655b6366f069, type: 3}
+  - label: ruin 6,0 m, look 1
+    variant: 7
+    tier: -1
+    look: 1
+    prefab: {fileID: 215215070315664401, guid: 643fcfc09394e3846b469bf095d10ede, type: 3}
+  - label: ruin 6,0 m, look 2
+    variant: 7
+    tier: -1
+    look: 2
+    prefab: {fileID: 7575051266930664752, guid: dfaa3b1a2afc39a40a0367be4556bdc4, type: 3}
+  - label: ruin 6,0 m, look 3
+    variant: 7
+    tier: -1
+    look: 3
+    prefab: {fileID: 257240567954633253, guid: 8762d4024e92782478e5bb91cc42366f, type: 3}
+  deadPrefab: {fileID: 1984300267719048152, guid: 5104e9f38370dd540acddcd7b5fce7f0, type: 3}
+  deadVariants: []
+  scale: 1
+  offset: {x: 0, y: 0, z: 0}
+  yawOffset: 0
+  hitFlash: 0.6
+  hitShake: 0.3
+  hitShakeSpeed: 60
+  shakeTilts: 0
+  breakFx: {fileID: 0}
+  hitFx: {fileID: 0}

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4711f8199826260448e4d919ff89116c, type: 3}
+  m_Name: Progression
+  m_EditorClassIdentifier: DropLands.Runtime::DropLands.ProgressionConfig
+  evolutionEvery: 5
+  slingStart: 32
+  stepBeforeFirstEvolution: 5
+  stepScale: 3
+  stepPower: 1.5
+  firstEvolutionJump: 32
+  secondEvolutionJump: 92
+  laterEvolutionJump: 95
+  laterEvolutionJumpGrowth: 5
+  shockBase: 6.5
+  shockPerLevel: 0.9
+  shockPerEvolution: 3
+  shockCapLevel: 5
+  discoveryPad: 0
+  impactPerLevel: 0.08
+  impactPerEvolution: 0.25
+  impactFrom: 5
+  impactMax: 3
+  hpBase: 100
+  hpPerLevel: 1.1
+  hpPerEvolution: 1.5
+  weaponBase: 10
+  weaponPerLevel: 4
+  weaponPerEvolution: 1.5
+  costGrowth: 1.35
+  majorCostStep: 1.4
+  zoneMax: 60
+  lootNear: 20
+  lootPerStep: 48
+  lookSteps: 4
