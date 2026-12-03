@@ -48,8 +48,8 @@ Material:
     - _Emission: 0
     - _Flash: 0
     - _FogAmount: 1
-    - _GroundBrightness: 0.94
-    - _GroundSaturation: 0.85
+    - _GroundBrightness: 0.88
+    - _GroundSaturation: 0.72
     - _MudAmount: 1
     - _MudCoverage: 0.3
     - _MudScale: 0.11

@@ -17,15 +17,15 @@ MonoBehaviour:
   sunIntensity: 0.62
   ambientGround: {r: 0.4, g: 0.44, b: 0.42, a: 1}
   ambientSky: {r: 0.56, g: 0.66, b: 0.78, a: 1}
-  fogColor: {r: 0.62, g: 0.83, b: 0.9, a: 1}
+  fogColor: {r: 0.55, g: 0.74, b: 0.93, a: 1}
   fogOffset: {x: 70, y: 520}
   aimFogFromRange: {x: 0.6, y: 1.3, z: 100}
   zoneColors:
-  - {r: 1.1, g: 1.32, b: 1.05, a: 1}
-  - {r: 0.92, g: 1.22, b: 1.02, a: 1}
-  - {r: 1.3, g: 1.22, b: 0.85, a: 1}
-  - {r: 1.3, g: 1.05, b: 0.85, a: 1}
-  - {r: 0.95, g: 0.92, b: 1.2, a: 1}
+  - {r: 1, g: 1.1, b: 0.97, a: 1}
+  - {r: 0.91, g: 1.05, b: 0.96, a: 1}
+  - {r: 1.09, g: 1.05, b: 0.88, a: 1}
+  - {r: 1.09, g: 0.97, b: 0.88, a: 1}
+  - {r: 0.93, g: 0.91, b: 1.05, a: 1}
   zoneSpan: 95
   groundNoise: 0.05
   groundSmooth: 1
@@ -57,14 +57,14 @@ MonoBehaviour:
   toonAmount: 0.75
   rampThreshold: 0.12
   rampSmoothing: 0.28
-  shadeSaturation: 0.35
+  shadeSaturation: 0.15
   shadowTint: {r: 0.66, g: 0.78, b: 1, a: 1}
   shadowTintAmount: 0.9
   realtimeShadows: 1
   shadowStrength: 0.6
   blobShadowStrength: 0.35
   rimColor: {r: 1, g: 0.96, b: 0.86, a: 1}
-  rimStrength: 0.32
+  rimStrength: 0.24
   rimMin: 0.5
   rimMax: 0.95
   outlineWidth: 2.2
