@@ -136,6 +136,30 @@ PrefabInstance:
       propertyPath: m_CullingMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 1937568874778681706, guid: 3b1c696c0930f8345a849b46db7990f7, type: 3}
+      propertyPath: m_Size
+      value: 1.4422327
+      objectReference: {fileID: 0}
+    - target: {fileID: 1937568874778681706, guid: 3b1c696c0930f8345a849b46db7990f7, type: 3}
+      propertyPath: m_LocalReferencePoint.y
+      value: 0.52290165
+      objectReference: {fileID: 0}
+    - target: {fileID: 1937568874778681706, guid: 3b1c696c0930f8345a849b46db7990f7, type: 3}
+      propertyPath: m_LODs.Array.data[0].screenRelativeHeight
+      value: 0.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 1937568874778681706, guid: 3b1c696c0930f8345a849b46db7990f7, type: 3}
+      propertyPath: m_LODs.Array.data[1].screenRelativeHeight
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 1937568874778681706, guid: 3b1c696c0930f8345a849b46db7990f7, type: 3}
+      propertyPath: m_LODs.Array.data[2].screenRelativeHeight
+      value: 0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 1937568874778681706, guid: 3b1c696c0930f8345a849b46db7990f7, type: 3}
+      propertyPath: m_LODs.Array.data[3].screenRelativeHeight
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1937568875067679883, guid: 3b1c696c0930f8345a849b46db7990f7, type: 3}
       propertyPath: m_LightProbeUsage
       value: 0

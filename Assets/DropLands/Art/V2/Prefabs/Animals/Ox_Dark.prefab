@@ -80,6 +80,26 @@ PrefabInstance:
       propertyPath: m_CullingMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 5493534771242113585, guid: 8459140a28c7eac4d8b170b721453d02, type: 3}
+      propertyPath: m_LocalReferencePoint.y
+      value: 0.5577628
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493534771242113585, guid: 8459140a28c7eac4d8b170b721453d02, type: 3}
+      propertyPath: m_LODs.Array.data[0].screenRelativeHeight
+      value: 0.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493534771242113585, guid: 8459140a28c7eac4d8b170b721453d02, type: 3}
+      propertyPath: m_LODs.Array.data[1].screenRelativeHeight
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493534771242113585, guid: 8459140a28c7eac4d8b170b721453d02, type: 3}
+      propertyPath: m_LODs.Array.data[2].screenRelativeHeight
+      value: 0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493534771242113585, guid: 8459140a28c7eac4d8b170b721453d02, type: 3}
+      propertyPath: m_LODs.Array.data[3].screenRelativeHeight
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5810342360009038440, guid: 8459140a28c7eac4d8b170b721453d02, type: 3}
       propertyPath: m_Name
       value: Model

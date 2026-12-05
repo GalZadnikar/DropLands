@@ -144,6 +144,30 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5819723729251989270, guid: b4d5b18ce23edfa48863e3da839a234d, type: 3}
+      propertyPath: m_Size
+      value: 1.6270489
+      objectReference: {fileID: 0}
+    - target: {fileID: 5819723729251989270, guid: b4d5b18ce23edfa48863e3da839a234d, type: 3}
+      propertyPath: m_LocalReferencePoint.y
+      value: 0.61077505
+      objectReference: {fileID: 0}
+    - target: {fileID: 5819723729251989270, guid: b4d5b18ce23edfa48863e3da839a234d, type: 3}
+      propertyPath: m_LODs.Array.data[0].screenRelativeHeight
+      value: 0.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 5819723729251989270, guid: b4d5b18ce23edfa48863e3da839a234d, type: 3}
+      propertyPath: m_LODs.Array.data[1].screenRelativeHeight
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 5819723729251989270, guid: b4d5b18ce23edfa48863e3da839a234d, type: 3}
+      propertyPath: m_LODs.Array.data[2].screenRelativeHeight
+      value: 0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 5819723729251989270, guid: b4d5b18ce23edfa48863e3da839a234d, type: 3}
+      propertyPath: m_LODs.Array.data[3].screenRelativeHeight
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5819723729251989271, guid: b4d5b18ce23edfa48863e3da839a234d, type: 3}
       propertyPath: m_Controller
       value: 

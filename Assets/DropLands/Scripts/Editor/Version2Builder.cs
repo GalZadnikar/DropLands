@@ -552,7 +552,21 @@ namespace DropLands.EditorTools
                 an.runtimeAnimatorController = ctrl;
                 an.applyRootMotion = false;                               // the game moves them
                 an.cullingMode = AnimatorCullingMode.CullCompletely;      // off-screen animals cost nothing
+                AnimalLods(root);                                         // small animals seen from afar: never LOD-cull them
             });
+        }
+
+        /// <summary>The Quirky prefabs ship showcase LOD cut-offs (95/70/35/5% of screen height), which cull a ~1 m animal
+        /// beyond ~25 m on the Mobile quality level. Swap in distances that suit the game camera; the last LOD never culls.</summary>
+        internal static void AnimalLods(GameObject root)
+        {
+            var lod = root.GetComponentInChildren<LODGroup>(true);
+            if (lod == null) return;
+            var lods = lod.GetLODs();
+            float[] h = { 0.12f, 0.06f, 0.03f };
+            for (int i = 0; i < lods.Length; i++)
+                lods[i].screenRelativeTransitionHeight = i == lods.Length - 1 ? 0f : h[Mathf.Min(i, h.Length - 1)] / (1 << Mathf.Max(0, i - h.Length + 1));
+            lod.SetLODs(lods);
         }
 
         const string AnimalHit = "Combat/Brawling/Toon/Radial/ToonRadialPunchLight", AnimalGone = "Interactive/Stars/StarPoof";

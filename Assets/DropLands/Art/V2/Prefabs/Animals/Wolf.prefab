@@ -96,6 +96,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8990534474562505788, guid: 458aa5a99a21f714ba7e1230b5fc7fec, type: 3}
+      propertyPath: m_LODs.Array.data[0].screenRelativeHeight
+      value: 0.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 8990534474562505788, guid: 458aa5a99a21f714ba7e1230b5fc7fec, type: 3}
+      propertyPath: m_LODs.Array.data[1].screenRelativeHeight
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 8990534474562505788, guid: 458aa5a99a21f714ba7e1230b5fc7fec, type: 3}
+      propertyPath: m_LODs.Array.data[2].screenRelativeHeight
+      value: 0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 8990534474562505788, guid: 458aa5a99a21f714ba7e1230b5fc7fec, type: 3}
+      propertyPath: m_LODs.Array.data[3].screenRelativeHeight
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8990534474562505789, guid: 458aa5a99a21f714ba7e1230b5fc7fec, type: 3}
       propertyPath: m_Controller
       value: 

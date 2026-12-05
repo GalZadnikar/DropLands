@@ -136,6 +136,26 @@ PrefabInstance:
       propertyPath: m_CullingMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3421489943700430711, guid: 810613ab32f4365459ae46a157f883a5, type: 3}
+      propertyPath: m_LocalReferencePoint.x
+      value: 0.00000008940697
+      objectReference: {fileID: 0}
+    - target: {fileID: 3421489943700430711, guid: 810613ab32f4365459ae46a157f883a5, type: 3}
+      propertyPath: m_LODs.Array.data[0].screenRelativeHeight
+      value: 0.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 3421489943700430711, guid: 810613ab32f4365459ae46a157f883a5, type: 3}
+      propertyPath: m_LODs.Array.data[1].screenRelativeHeight
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 3421489943700430711, guid: 810613ab32f4365459ae46a157f883a5, type: 3}
+      propertyPath: m_LODs.Array.data[2].screenRelativeHeight
+      value: 0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 3421489943700430711, guid: 810613ab32f4365459ae46a157f883a5, type: 3}
+      propertyPath: m_LODs.Array.data[3].screenRelativeHeight
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3421489943894858130, guid: 810613ab32f4365459ae46a157f883a5, type: 3}
       propertyPath: m_LightProbeUsage
       value: 0
